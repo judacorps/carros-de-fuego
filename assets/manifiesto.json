@@ -1,0 +1,260 @@
+{
+ "archivos": [
+  {
+   "ruta": "modelos/dalila.json",
+   "bytes": 620474
+  },
+  {
+   "ruta": "modelos/david.json",
+   "bytes": 612733
+  },
+  {
+   "ruta": "modelos/elias.json",
+   "bytes": 817495
+  },
+  {
+   "ruta": "modelos/ester.json",
+   "bytes": 644074
+  },
+  {
+   "ruta": "modelos/goliat.json",
+   "bytes": 548151
+  },
+  {
+   "ruta": "modelos/moises.json",
+   "bytes": 746698
+  },
+  {
+   "ruta": "modelos/noe.json",
+   "bytes": 622164
+  },
+  {
+   "ruta": "modelos/props.json",
+   "bytes": 778600
+  },
+  {
+   "ruta": "modelos/sanson.json",
+   "bytes": 818418
+  },
+  {
+   "ruta": "img/cara_dalila.webp",
+   "bytes": 7630
+  },
+  {
+   "ruta": "img/cara_david.webp",
+   "bytes": 6644
+  },
+  {
+   "ruta": "img/cara_elias.webp",
+   "bytes": 6970
+  },
+  {
+   "ruta": "img/cara_ester.webp",
+   "bytes": 9016
+  },
+  {
+   "ruta": "img/cara_goliat.webp",
+   "bytes": 7174
+  },
+  {
+   "ruta": "img/cara_moises.webp",
+   "bytes": 7406
+  },
+  {
+   "ruta": "img/cara_noe.webp",
+   "bytes": 6256
+  },
+  {
+   "ruta": "img/cara_sanson.webp",
+   "bytes": 7400
+  },
+  {
+   "ruta": "img/card_dalila.webp",
+   "bytes": 14670
+  },
+  {
+   "ruta": "img/card_david.webp",
+   "bytes": 13670
+  },
+  {
+   "ruta": "img/card_elias.webp",
+   "bytes": 13778
+  },
+  {
+   "ruta": "img/card_ester.webp",
+   "bytes": 16410
+  },
+  {
+   "ruta": "img/card_goliat.webp",
+   "bytes": 14390
+  },
+  {
+   "ruta": "img/card_moises.webp",
+   "bytes": 15328
+  },
+  {
+   "ruta": "img/card_noe.webp",
+   "bytes": 12828
+  },
+  {
+   "ruta": "img/card_sanson.webp",
+   "bytes": 15894
+  },
+  {
+   "ruta": "img/logo.webp",
+   "bytes": 124288
+  },
+  {
+   "ruta": "img/obj_fuego.webp",
+   "bytes": 9202
+  },
+  {
+   "ruta": "img/obj_langostas.webp",
+   "bytes": 9408
+  },
+  {
+   "ruta": "img/obj_mana.webp",
+   "bytes": 8772
+  },
+  {
+   "ruta": "img/obj_mana3.webp",
+   "bytes": 10792
+  },
+  {
+   "ruta": "img/obj_piedra.webp",
+   "bytes": 8568
+  },
+  {
+   "ruta": "img/obj_rana.webp",
+   "bytes": 9884
+  },
+  {
+   "ruta": "img/obj_tinieblas.webp",
+   "bytes": 7414
+  },
+  {
+   "ruta": "img/obj_trompeta.webp",
+   "bytes": 9608
+  },
+  {
+   "ruta": "img/pano_diluvio.webp",
+   "bytes": 342514
+  },
+  {
+   "ruta": "img/pano_jerico.webp",
+   "bytes": 320844
+  },
+  {
+   "ruta": "img/pano_marrojo.webp",
+   "bytes": 201388
+  },
+  {
+   "ruta": "img/pano_sinai.webp",
+   "bytes": 225202
+  },
+  {
+   "ruta": "img/portada.webp",
+   "bytes": 277648
+  },
+  {
+   "ruta": "img/tex_adoquin.webp",
+   "bytes": 124470
+  },
+  {
+   "ruta": "img/tex_arena.webp",
+   "bytes": 36536
+  },
+  {
+   "ruta": "img/tex_marfondo.webp",
+   "bytes": 65014
+  },
+  {
+   "ruta": "img/tex_pasto.webp",
+   "bytes": 229212
+  },
+  {
+   "ruta": "audio/musica_carrera.mp3",
+   "bytes": 359175
+  },
+  {
+   "ruta": "audio/musica_menu.mp3",
+   "bytes": 222294
+  },
+  {
+   "ruta": "audio/sfx_cantaro.mp3",
+   "bytes": 9135
+  },
+  {
+   "ruta": "audio/sfx_chispa.mp3",
+   "bytes": 3806
+  },
+  {
+   "ruta": "audio/sfx_clic.mp3",
+   "bytes": 2239
+  },
+  {
+   "ruta": "audio/sfx_cuenta.mp3",
+   "bytes": 2866
+  },
+  {
+   "ruta": "audio/sfx_fuego.mp3",
+   "bytes": 15091
+  },
+  {
+   "ruta": "audio/sfx_golpe.mp3",
+   "bytes": 11643
+  },
+  {
+   "ruta": "audio/sfx_langostas.mp3",
+   "bytes": 15091
+  },
+  {
+   "ruta": "audio/sfx_lanzar.mp3",
+   "bytes": 4433
+  },
+  {
+   "ruta": "audio/sfx_meta.mp3",
+   "bytes": 29511
+  },
+  {
+   "ruta": "audio/sfx_ok.mp3",
+   "bytes": 5687
+  },
+  {
+   "ruta": "audio/sfx_piedra.mp3",
+   "bytes": 3806
+  },
+  {
+   "ruta": "audio/sfx_rana.mp3",
+   "bytes": 6941
+  },
+  {
+   "ruta": "audio/sfx_salida.mp3",
+   "bytes": 7881
+  },
+  {
+   "ruta": "audio/sfx_salto.mp3",
+   "bytes": 5060
+  },
+  {
+   "ruta": "audio/sfx_tinieblas.mp3",
+   "bytes": 15091
+  },
+  {
+   "ruta": "audio/sfx_trompeta.mp3",
+   "bytes": 17599
+  },
+  {
+   "ruta": "audio/sfx_turbo.mp3",
+   "bytes": 10389
+  },
+  {
+   "ruta": "audio/sfx_ultima.mp3",
+   "bytes": 20107
+  },
+  {
+   "ruta": "audio/sfx_vuelta.mp3",
+   "bytes": 10389
+  }
+ ]
+}
