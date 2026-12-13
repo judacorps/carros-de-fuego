@@ -213,6 +213,9 @@ body.en-carrera #hud { display: block; }
 #btn-objeto { right: calc(max(22px, env(safe-area-inset-right)) + 128px); bottom: calc(max(26px, env(safe-area-inset-bottom)) + 52px); width: 92px; height: 92px; font-size: 12px; background: radial-gradient(circle at 35% 30%, #fff0a8, var(--oro) 55%, #c26a0a); border: 4px solid #fff4c4; box-shadow: 0 6px 0 #7a3a04, 0 10px 20px rgba(0,0,0,.4); padding: 0; display: grid; place-items: center; }
 #btn-objeto img { width: 84%; height: 84%; }
 #btn-objeto.vacio { opacity: .55; filter: saturate(.4); }
+#btn-objeto .flecha { position: absolute; left: 50%; bottom: -26px; transform: translateX(-50%); font-style: normal; font-size: 20px; line-height: 1; color: var(--oro); opacity: .95; text-shadow: 0 2px 3px #000; animation: flecha 1.2s ease-in-out infinite; }
+@keyframes flecha { 50% { transform: translate(-50%, 4px); } }
+#controles-tactiles button#btn-objeto.atras { transform: translateY(14px) scale(.94); filter: brightness(1.25) hue-rotate(-20deg); }
 #btn-freno { right: calc(max(22px, env(safe-area-inset-right)) + 22px); bottom: calc(max(26px, env(safe-area-inset-bottom)) + 136px); width: 70px; height: 70px; font-size: 11px; background: radial-gradient(circle at 35% 30%, #9aa6b8, #4b5568 60%, #252b38); border: 3px solid #d7dde8; box-shadow: 0 5px 0 #151821; }
 #controles-tactiles button.on { transform: translateY(4px) scale(.96); filter: brightness(1.2); }
 body.tactil #hud-lugar { font-size: 64px; bottom: auto; top: calc(max(10px, env(safe-area-inset-top)) + 62px); }
@@ -301,10 +304,11 @@ body.retrato .pista-tactil { left: 6%; bottom: 30%; }
     <div class="tarjeta"><h3>En el teléfono</h3>
       <p>El carro acelera solo. Desliza el dedo a la izquierda o a la derecha en la mitad izquierda de la pantalla para girar.</p>
       <p><b>Derrape:</b> mantenlo apretado mientras giras. Al soltarlo ganas un turbo: azul, naranja y el más fuerte, morado.</p>
-      <p><b>Objeto:</b> lanza lo que sacaste del cántaro. <b>Freno:</b> frena y da reversa.</p></div>
+      <p><b>Objeto:</b> tócalo para lanzar hacia adelante. Para lanzarlo <b>hacia atrás</b>, desliza el dedo hacia abajo sobre el botón. <b>Freno:</b> frena y da reversa.</p></div>
     <div class="tarjeta"><h3>En la computadora</h3>
       <p><kbd>↑</kbd> o <kbd>W</kbd> acelerar · <kbd>↓</kbd> o <kbd>S</kbd> frenar · <kbd>←</kbd> <kbd>→</kbd> o <kbd>A</kbd> <kbd>D</kbd> girar</p>
       <p><kbd>Espacio</kbd> derrapar · <kbd>X</kbd> o <kbd>Shift</kbd> usar objeto · <kbd>Esc</kbd> pausa</p>
+      <p>Para lanzar <b>hacia atrás</b>, mantén <kbd>↓</kbd> o <kbd>S</kbd> al usar el objeto. Con control: palanca abajo.</p>
       <p>Acelera justo cuando aparece el <b>1</b> de la cuenta regresiva para un arranque perfecto. En las rampas, aprieta derrapar en el aire para hacer una pirueta y caer con turbo.</p></div>
   </div>
   <h2 style="font-size:24px">Objetos de los cántaros</h2>
