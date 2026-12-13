@@ -177,6 +177,12 @@ body.en-carrera #hud { display: block; }
 #hud-objeto b { position: absolute; right: -6px; bottom: -4px; background: var(--vino); border: 2px solid var(--oro); border-radius: 10px; padding: 0 5px; font-size: 14px; }
 #hud-objeto.vacio { opacity: .55; }
 #hud-objeto.ruleta { animation: ruleta .12s linear infinite; }
+#hud-ranuras { position: relative; }
+#hud-objeto2 { position: absolute; right: calc(100% - 8px); top: -2px; width: 44px; height: 44px; border-radius: 50%; background: rgba(30,8,3,.6); border: 3px solid var(--oro); box-shadow: 0 3px 8px rgba(0,0,0,.5); display: grid; place-items: center; z-index: -1; }
+#hud-objeto2 img { width: 86%; height: 86%; }
+#hud-objeto2 b { position: absolute; left: -6px; bottom: -6px; background: var(--vino); border: 2px solid var(--oro); border-radius: 9px; padding: 0 4px; font-size: 11px; }
+#hud-objeto2.vacio { opacity: .4; }
+#hud-objeto2.ruleta { animation: ruleta .12s linear infinite; }
 @keyframes ruleta { 50% { transform: scale(1.08); } }
 #hud-objeto-nombre { margin-top: 4px; font-size: 13px; text-shadow: 0 2px 3px #000; min-height: 16px; }
 #hud-der { position: absolute; right: max(12px, env(safe-area-inset-right)); top: max(10px, env(safe-area-inset-top)); display: flex; align-items: flex-start; gap: 8px; }
@@ -235,6 +241,8 @@ body.tactil #hud-orden { display: none; }
 body.tactil #hud-mapa { width: 118px; height: 118px; }
 body.tactil.retrato #hud-mapa { width: 96px; height: 96px; }
 body.tactil.retrato #hud-objeto { width: 62px; height: 62px; }
+body.tactil.retrato #hud-objeto2 { width: 38px; height: 38px; right: auto; left: calc(100% - 8px); }
+body.tactil.retrato #hud-objeto2 b { left: auto; right: -6px; }
 body.tactil.retrato #btn-derrape { width: 98px; height: 98px; }
 body.tactil.retrato #btn-objeto { width: 80px; height: 80px; right: calc(max(18px, env(safe-area-inset-right)) + 108px); }
 body.retrato #hud-der { flex-direction: column; align-items: flex-end; }
@@ -275,7 +283,7 @@ body.retrato .pista-tactil { left: 6%; bottom: 30%; }
   #modo .botones { position: sticky; bottom: 0; padding: 6px 0 8px; background: linear-gradient(transparent, #2a0904 35%); width: 100%; }
   #modo .botones button { padding: .45em 1.1em; font-size: 14px; }
 }
-@media (max-height: 420px) { #hud-mapa { width: 100px; height: 100px; } #hud-objeto { width: 60px; height: 60px; } #hud-orden { display: none; } }
+@media (max-height: 420px) { #hud-mapa { width: 100px; height: 100px; } #hud-objeto { width: 60px; height: 60px; } #hud-objeto2 { width: 36px; height: 36px; } #hud-orden { display: none; } }
 </style>
 </head>
 <body>
@@ -333,11 +341,12 @@ body.retrato .pista-tactil { left: 6%; bottom: 30%; }
     <div class="tarjeta"><h3>En el teléfono</h3>
       <p>El carro acelera solo. Desliza el dedo a la izquierda o a la derecha en la mitad izquierda de la pantalla para girar.</p>
       <p><b>Derrape:</b> mantenlo apretado mientras giras. Al soltarlo ganas un turbo: azul, naranja y el más fuerte, morado.</p>
-      <p><b>Objeto:</b> tócalo para lanzar hacia adelante. Para lanzarlo <b>hacia atrás</b>, desliza el dedo hacia abajo sobre el botón. <b>Freno:</b> frena y da reversa.</p></div>
+      <p><b>Objeto:</b> tócalo para lanzar hacia adelante. Para lanzarlo <b>hacia atrás</b>, desliza el dedo hacia abajo sobre el botón. <b>Freno:</b> frena y da reversa.</p>
+      <p>Puedes guardar <b>2 objetos</b>: el segundo espera en el círculo chico y pasa al frente cuando usas el primero.</p></div>
     <div class="tarjeta"><h3>En la computadora</h3>
       <p><kbd>↑</kbd> o <kbd>W</kbd> acelerar · <kbd>↓</kbd> o <kbd>S</kbd> frenar · <kbd>←</kbd> <kbd>→</kbd> o <kbd>A</kbd> <kbd>D</kbd> girar</p>
       <p><kbd>Espacio</kbd> derrapar · <kbd>X</kbd> o <kbd>Shift</kbd> usar objeto · <kbd>Esc</kbd> pausa</p>
-      <p>Para lanzar <b>hacia atrás</b>, mantén <kbd>↓</kbd> o <kbd>S</kbd> al usar el objeto. Con control: palanca abajo.</p>
+      <p>Los objetos salen hacia adelante. Para lanzar <b>hacia atrás</b>, mantén <kbd>↓</kbd> o <kbd>S</kbd> al usar el objeto. Con control: palanca abajo. Puedes guardar <b>2 objetos</b>.</p>
       <p>Acelera justo cuando aparece el <b>1</b> de la cuenta regresiva para un arranque perfecto. En las rampas, aprieta derrapar en el aire para hacer una pirueta y caer con turbo.</p></div>
   </div>
   <h2 style="font-size:24px">Objetos de los cántaros</h2>
@@ -360,7 +369,7 @@ body.retrato .pista-tactil { left: 6%; bottom: 30%; }
 
 <div id="hud">
   <div id="hud-izq"><div id="hud-vuelta">VUELTA <b id="hud-vuelta-n">1</b>/<span id="hud-total">3</span></div><div id="hud-tiempo">0:00.00</div></div>
-  <div id="hud-centro"><div id="hud-objeto" class="vacio"></div><div id="hud-objeto-nombre"></div></div>
+  <div id="hud-centro"><div id="hud-ranuras"><div id="hud-objeto2" class="vacio"></div><div id="hud-objeto" class="vacio"></div></div><div id="hud-objeto-nombre"></div></div>
   <div id="hud-der"><canvas id="hud-mapa"></canvas><button id="btn-pausa" aria-label="Pausa">❚❚</button></div>
   <div id="hud-orden"></div>
   <div id="hud-lugar">8<sup>º</sup></div>
