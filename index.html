@@ -71,7 +71,7 @@ body.retrato:not(.en-carrera) #menu nav { width: min(320px, 84vw); }
 /* selección de personaje */
 #personajes { align-items: flex-end; justify-content: center; padding-right: max(20px, env(safe-area-inset-right)); }
 .panel-sel { width: min(50vw, 600px); max-height: 100%; display: flex; flex-direction: column; gap: 1.4vh; background: rgba(25,6,3,.72); border: 2px solid rgba(255,201,60,.5); border-radius: 22px; padding: 2vh 18px; box-shadow: 0 20px 50px rgba(0,0,0,.5); overflow-y: auto; }
-#rejilla { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+#rejilla { display: grid; grid-template-columns: repeat(6, 1fr); gap: 7px; }
 .carta { position: relative; padding: 0; border: 3px solid rgba(255,255,255,.18); border-radius: 12px; overflow: hidden; background: var(--c); aspect-ratio: 4 / 5; transition: transform .12s, border-color .12s; }
 .carta img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .carta span { position: absolute; left: 0; right: 0; bottom: 0; padding: 14px 2px 4px; font-weight: 900; font-size: clamp(11px, 1.7vh, 15px); color: #fff; text-shadow: 0 2px 3px #000; background: linear-gradient(transparent, rgba(0,0,0,.75)); }
@@ -99,6 +99,11 @@ body.retrato .stat { margin: 1px 0; }
 .opcion b { font-family: Cinzel, serif; font-size: 18px; }
 .opcion small { opacity: .75; }
 .opcion.activa { background: linear-gradient(180deg, #ffe58a, var(--oro2)); color: #3a1204; border-color: #fff0b8; }
+#copas { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+.copa { background: rgba(0,0,0,.35); color: var(--crema); border: 2px solid rgba(255,255,255,.18); border-radius: 30px; padding: 6px 22px; display: flex; flex-direction: column; align-items: center; }
+.copa b { font-family: Cinzel, serif; font-size: 17px; }
+.copa small { font-size: 11px; opacity: .7; }
+.copa.activa { border-color: var(--oro); background: rgba(255,201,60,.16); box-shadow: 0 0 0 3px rgba(255,201,60,.3); }
 #lista-pistas { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; width: min(1100px, 100%); }
 .pista-carta { background: rgba(0,0,0,.35); color: var(--crema); border: 3px solid rgba(255,255,255,.14); border-radius: 16px; padding: 0 0 10px; overflow: hidden; text-align: center; display: flex; flex-direction: column; gap: 3px; }
 .pista-carta .foto { height: clamp(70px, 16vh, 150px); background-size: auto 100%; background-position: 30% 50%; }
@@ -109,6 +114,13 @@ body.retrato .stat { margin: 1px 0; }
 .pista-carta.fija { cursor: default; }
 #modo-nota { margin: 0; text-align: center; opacity: .85; max-width: 640px; }
 body.retrato #lista-pistas { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+body.retrato #rejilla { grid-template-columns: repeat(4, 1fr); gap: 6px; }
+body.retrato .carta { aspect-ratio: 1 / 1; }
+body.retrato .copa { padding: 5px 16px; }
+body.retrato .copa small { display: none; }
+body.retrato #modo .botones { position: sticky; bottom: 0; padding: 8px 0 10px; background: linear-gradient(transparent, #2a0904 35%); width: 100%; }
+body.retrato #modo .botones { flex-wrap: nowrap; }
+body.retrato #modo .botones button { padding: .55em 1em; font-size: 16px; }
 
 /* ayuda y opciones */
 .columnas { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; width: min(1000px, 100%); }
@@ -246,6 +258,22 @@ body.retrato .pista-tactil { left: 6%; bottom: 30%; }
   #res-tabla img { width: 22px; height: 22px; }
   #res-botones { position: sticky; bottom: -10px; padding: 6px 0 4px; background: rgba(35,9,4,.97); }
   #res-botones button { padding: .45em .9em; font-size: 13px; }
+  #modo { gap: 7px; padding-top: 10px; padding-bottom: 0; }
+  #modo h2 { font-size: 20px; }
+  #modo .opcion { padding: 3px 14px; min-width: 92px; }
+  #modo .opcion b { font-size: 14px; }
+  #modo .opcion small { font-size: 10px; }
+  .copa { padding: 3px 16px; }
+  .copa b { font-size: 14px; }
+  .copa small { display: none; }
+  #lista-pistas { gap: 8px; }
+  .pista-carta { padding-bottom: 5px; border-radius: 12px; }
+  .pista-carta .foto { height: 58px; }
+  .pista-carta b { font-size: 12px; }
+  .pista-carta small, .pista-carta em { font-size: 10px; }
+  #modo-nota { font-size: 12px; }
+  #modo .botones { position: sticky; bottom: 0; padding: 6px 0 8px; background: linear-gradient(transparent, #2a0904 35%); width: 100%; }
+  #modo .botones button { padding: .45em 1.1em; font-size: 14px; }
 }
 @media (max-height: 420px) { #hud-mapa { width: 100px; height: 100px; } #hud-objeto { width: 60px; height: 60px; } #hud-orden { display: none; } }
 </style>
@@ -293,6 +321,7 @@ body.retrato .pista-tactil { left: 6%; bottom: 30%; }
 <div id="modo" class="pantalla fondo-oscuro">
   <h2 id="modo-titulo">Carrera rápida</h2>
   <div id="dificultades"></div>
+  <div id="copas"></div>
   <div id="lista-pistas"></div>
   <p id="modo-nota"></p>
   <div class="botones"><button class="sec" data-atras>Atrás</button><button id="btn-correr" class="gordo">¡A correr!</button></div>

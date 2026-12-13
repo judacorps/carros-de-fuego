@@ -5,6 +5,10 @@
    "bytes": 620474
   },
   {
+   "ruta": "modelos/daniel.json",
+   "bytes": 611387
+  },
+  {
    "ruta": "modelos/david.json",
    "bytes": 612733
   },
@@ -21,6 +25,18 @@
    "bytes": 548151
   },
   {
+   "ruta": "modelos/jonas.json",
+   "bytes": 583108
+  },
+  {
+   "ruta": "modelos/jose.json",
+   "bytes": 661720
+  },
+  {
+   "ruta": "modelos/miriam.json",
+   "bytes": 727022
+  },
+  {
    "ruta": "modelos/moises.json",
    "bytes": 746698
   },
@@ -30,7 +46,7 @@
   },
   {
    "ruta": "modelos/props.json",
-   "bytes": 778600
+   "bytes": 1882693
   },
   {
    "ruta": "modelos/sanson.json",
@@ -39,6 +55,10 @@
   {
    "ruta": "img/cara_dalila.webp",
    "bytes": 7630
+  },
+  {
+   "ruta": "img/cara_daniel.webp",
+   "bytes": 6512
   },
   {
    "ruta": "img/cara_david.webp",
@@ -57,6 +77,18 @@
    "bytes": 7174
   },
   {
+   "ruta": "img/cara_jonas.webp",
+   "bytes": 6636
+  },
+  {
+   "ruta": "img/cara_jose.webp",
+   "bytes": 6660
+  },
+  {
+   "ruta": "img/cara_miriam.webp",
+   "bytes": 7530
+  },
+  {
    "ruta": "img/cara_moises.webp",
    "bytes": 7406
   },
@@ -73,6 +105,10 @@
    "bytes": 14670
   },
   {
+   "ruta": "img/card_daniel.webp",
+   "bytes": 16634
+  },
+  {
    "ruta": "img/card_david.webp",
    "bytes": 13670
   },
@@ -87,6 +123,18 @@
   {
    "ruta": "img/card_goliat.webp",
    "bytes": 14390
+  },
+  {
+   "ruta": "img/card_jonas.webp",
+   "bytes": 14386
+  },
+  {
+   "ruta": "img/card_jose.webp",
+   "bytes": 15332
+  },
+  {
+   "ruta": "img/card_miriam.webp",
+   "bytes": 16050
   },
   {
    "ruta": "img/card_moises.webp",
@@ -137,8 +185,20 @@
    "bytes": 9608
   },
   {
+   "ruta": "img/pano_babilonia.webp",
+   "bytes": 492930
+  },
+  {
    "ruta": "img/pano_diluvio.webp",
    "bytes": 342514
+  },
+  {
+   "ruta": "img/pano_eden.webp",
+   "bytes": 718510
+  },
+  {
+   "ruta": "img/pano_egipto.webp",
+   "bytes": 330070
   },
   {
    "ruta": "img/pano_jerico.webp",
@@ -151,6 +211,10 @@
   {
    "ruta": "img/pano_sinai.webp",
    "bytes": 225202
+  },
+  {
+   "ruta": "img/pano_tormenta.webp",
+   "bytes": 304580
   },
   {
    "ruta": "img/portada.webp",
@@ -171,6 +235,10 @@
   {
    "ruta": "img/tex_pasto.webp",
    "bytes": 229212
+  },
+  {
+   "ruta": "img/tex_tablas.webp",
+   "bytes": 124770
   },
   {
    "ruta": "audio/musica_carrera.mp3",
