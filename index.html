@@ -236,6 +236,9 @@ body.en-carrera #hud { display: block; }
 #controles-tactiles button#btn-objeto.atras { transform: translateY(14px) scale(.94); filter: brightness(1.25) hue-rotate(-20deg); }
 #btn-freno { right: calc(max(22px, env(safe-area-inset-right)) + 22px); bottom: calc(max(26px, env(safe-area-inset-bottom)) + 136px); width: 70px; height: 70px; font-size: 11px; background: radial-gradient(circle at 35% 30%, #9aa6b8, #4b5568 60%, #252b38); border: 3px solid #d7dde8; box-shadow: 0 5px 0 #151821; }
 #controles-tactiles button.on { transform: translateY(4px) scale(.96); filter: brightness(1.2); }
+#btn-mirar { right: calc(max(22px, env(safe-area-inset-right)) + 102px); bottom: calc(max(26px, env(safe-area-inset-bottom)) + 136px); width: 52px; height: 52px; font-size: 9px; line-height: 1.1; background: radial-gradient(circle at 35% 30%, #8fd3e8, #2f7f9c 60%, #163f52); border: 3px solid #d4f1fa; box-shadow: 0 4px 0 #0d2833; }
+#hud-atras { position: absolute; left: 50%; top: 34%; transform: translateX(-50%); padding: 4px 14px; border-radius: 12px; background: rgba(20,40,52,.55); border: 2px solid #8fd3e8; font-size: 14px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; display: none; }
+body.mirando-atras #hud-atras { display: block; }
 body.tactil #hud-lugar { font-size: 64px; bottom: auto; top: calc(max(10px, env(safe-area-inset-top)) + 62px); }
 body.tactil #hud-orden { display: none; }
 body.tactil #hud-mapa { width: 118px; height: 118px; }
@@ -342,10 +345,11 @@ body.retrato .pista-tactil { left: 6%; bottom: 30%; }
       <p>El carro acelera solo. Desliza el dedo a la izquierda o a la derecha en la mitad izquierda de la pantalla para girar.</p>
       <p><b>Derrape:</b> mantenlo apretado mientras giras. Al soltarlo ganas un turbo: azul, naranja y el más fuerte, morado.</p>
       <p><b>Objeto:</b> tócalo para lanzar hacia adelante. Para lanzarlo <b>hacia atrás</b>, desliza el dedo hacia abajo sobre el botón. <b>Freno:</b> frena y da reversa.</p>
-      <p>Puedes guardar <b>2 objetos</b>: el segundo espera en el círculo chico y pasa al frente cuando usas el primero.</p></div>
+      <p>Puedes guardar <b>2 objetos</b>: el segundo espera en el círculo chico y pasa al frente cuando usas el primero.</p>
+      <p><b>Ver atrás:</b> mantén apretado ese botón para ver qué tan cerca vienen los demás.</p></div>
     <div class="tarjeta"><h3>En la computadora</h3>
       <p><kbd>↑</kbd> o <kbd>W</kbd> acelerar · <kbd>↓</kbd> o <kbd>S</kbd> frenar · <kbd>←</kbd> <kbd>→</kbd> o <kbd>A</kbd> <kbd>D</kbd> girar</p>
-      <p><kbd>Espacio</kbd> derrapar · <kbd>X</kbd> o <kbd>Shift</kbd> usar objeto · <kbd>Esc</kbd> pausa</p>
+      <p><kbd>Espacio</kbd> derrapar · <kbd>X</kbd> o <kbd>Shift</kbd> usar objeto · mantén <kbd>C</kbd> o <kbd>Q</kbd> para ver atrás · <kbd>Esc</kbd> pausa</p>
       <p>Los objetos salen hacia adelante. Para lanzar <b>hacia atrás</b>, mantén <kbd>↓</kbd> o <kbd>S</kbd> al usar el objeto. Con control: palanca abajo. Puedes guardar <b>2 objetos</b>.</p>
       <p>Acelera justo cuando aparece el <b>1</b> de la cuenta regresiva para un arranque perfecto. En las rampas, aprieta derrapar en el aire para hacer una pirueta y caer con turbo.</p></div>
   </div>
@@ -369,6 +373,7 @@ body.retrato .pista-tactil { left: 6%; bottom: 30%; }
 
 <div id="hud">
   <div id="hud-izq"><div id="hud-vuelta">VUELTA <b id="hud-vuelta-n">1</b>/<span id="hud-total">3</span></div><div id="hud-tiempo">0:00.00</div></div>
+  <div id="hud-atras">◀ Vista atrás ▶</div>
   <div id="hud-centro"><div id="hud-ranuras"><div id="hud-objeto2" class="vacio"></div><div id="hud-objeto" class="vacio"></div></div><div id="hud-objeto-nombre"></div></div>
   <div id="hud-der"><canvas id="hud-mapa"></canvas><button id="btn-pausa" aria-label="Pausa">❚❚</button></div>
   <div id="hud-orden"></div>
@@ -383,6 +388,7 @@ body.retrato .pista-tactil { left: 6%; bottom: 30%; }
 <div id="controles-tactiles">
   <div id="zona-volante"><div id="perilla"><i></i></div><span class="pista-tactil">◀ Desliza para girar ▶</span></div>
   <button id="btn-freno">Freno</button>
+  <button id="btn-mirar" aria-label="Ver hacia atrás">Ver<br>atrás</button>
   <button id="btn-objeto" class="vacio"><span>Objeto</span></button>
   <button id="btn-derrape">Derrape</button>
 </div>
@@ -404,6 +410,6 @@ body.retrato .pista-tactil { left: 6%; bottom: 30%; }
   <div class="botones"><button id="btn-podio-menu" class="gordo">Menú</button></div>
 </div>
 
-<script src="juego.js"></script>
+<script src="juego.2IXWAUTC.js"></script>
 </body>
 </html>
