@@ -285,6 +285,10 @@ body.retrato .pista-tactil { left: 6%; bottom: 30%; }
   #modo-nota { font-size: 12px; }
   #modo .botones { position: sticky; bottom: 0; padding: 6px 0 8px; background: linear-gradient(transparent, #2a0904 35%); width: 100%; }
   #modo .botones button { padding: .45em 1.1em; font-size: 14px; }
+  /* 16 pilotos en 2 filas para que la ficha quepa sin deslizar */
+  .panel-sel { width: min(62vw, 600px); }
+  #rejilla { grid-template-columns: repeat(8, 1fr); gap: 5px; }
+  .carta span { font-size: 10px; padding: 10px 1px 3px; letter-spacing: -.2px; }
 }
 @media (max-height: 420px) { #hud-mapa { width: 100px; height: 100px; } #hud-objeto { width: 60px; height: 60px; } #hud-objeto2 { width: 36px; height: 36px; } #hud-orden { display: none; } }
 </style>
@@ -410,6 +414,6 @@ body.retrato .pista-tactil { left: 6%; bottom: 30%; }
   <div class="botones"><button id="btn-podio-menu" class="gordo">Menú</button></div>
 </div>
 
-<script src="juego.7Y2QCLBQ.js"></script>
+<script src="juego.FAZ5JKES.js"></script>
 </body>
 </html>

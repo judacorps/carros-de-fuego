@@ -13,6 +13,10 @@
    "bytes": 612733
   },
   {
+   "ruta": "modelos/debora.json",
+   "bytes": 657970
+  },
+  {
    "ruta": "modelos/elias.json",
    "bytes": 817495
   },
@@ -33,6 +37,10 @@
    "bytes": 661720
   },
   {
+   "ruta": "modelos/josue.json",
+   "bytes": 576193
+  },
+  {
    "ruta": "modelos/miriam.json",
    "bytes": 727022
   },
@@ -49,6 +57,14 @@
    "bytes": 2545280
   },
   {
+   "ruta": "modelos/rut.json",
+   "bytes": 727364
+  },
+  {
+   "ruta": "modelos/salomon.json",
+   "bytes": 865146
+  },
+  {
    "ruta": "modelos/sanson.json",
    "bytes": 818418
   },
@@ -63,6 +79,10 @@
   {
    "ruta": "img/cara_david.webp",
    "bytes": 6644
+  },
+  {
+   "ruta": "img/cara_debora.webp",
+   "bytes": 8088
   },
   {
    "ruta": "img/cara_elias.webp",
@@ -85,6 +105,10 @@
    "bytes": 6660
   },
   {
+   "ruta": "img/cara_josue.webp",
+   "bytes": 8730
+  },
+  {
    "ruta": "img/cara_miriam.webp",
    "bytes": 7530
   },
@@ -95,6 +119,14 @@
   {
    "ruta": "img/cara_noe.webp",
    "bytes": 6256
+  },
+  {
+   "ruta": "img/cara_rut.webp",
+   "bytes": 6982
+  },
+  {
+   "ruta": "img/cara_salomon.webp",
+   "bytes": 7648
   },
   {
    "ruta": "img/cara_sanson.webp",
@@ -111,6 +143,10 @@
   {
    "ruta": "img/card_david.webp",
    "bytes": 13670
+  },
+  {
+   "ruta": "img/card_debora.webp",
+   "bytes": 16302
   },
   {
    "ruta": "img/card_elias.webp",
@@ -133,6 +169,10 @@
    "bytes": 15332
   },
   {
+   "ruta": "img/card_josue.webp",
+   "bytes": 15012
+  },
+  {
    "ruta": "img/card_miriam.webp",
    "bytes": 16050
   },
@@ -143,6 +183,14 @@
   {
    "ruta": "img/card_noe.webp",
    "bytes": 12828
+  },
+  {
+   "ruta": "img/card_rut.webp",
+   "bytes": 13888
+  },
+  {
+   "ruta": "img/card_salomon.webp",
+   "bytes": 14982
   },
   {
    "ruta": "img/card_sanson.webp",
