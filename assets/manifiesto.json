@@ -46,7 +46,7 @@
   },
   {
    "ruta": "modelos/props.json",
-   "bytes": 1882693
+   "bytes": 2545280
   },
   {
    "ruta": "modelos/sanson.json",
@@ -185,6 +185,10 @@
    "bytes": 9608
   },
   {
+   "ruta": "img/pano_babel.webp",
+   "bytes": 180548
+  },
+  {
    "ruta": "img/pano_babilonia.webp",
    "bytes": 492930
   },
@@ -201,12 +205,24 @@
    "bytes": 330070
   },
   {
+   "ruta": "img/pano_jacob.webp",
+   "bytes": 258976
+  },
+  {
    "ruta": "img/pano_jerico.webp",
    "bytes": 320844
   },
   {
+   "ruta": "img/pano_libano.webp",
+   "bytes": 348150
+  },
+  {
    "ruta": "img/pano_marrojo.webp",
    "bytes": 201388
+  },
+  {
+   "ruta": "img/pano_marsal.webp",
+   "bytes": 196026
   },
   {
    "ruta": "img/pano_sinai.webp",
@@ -233,8 +249,20 @@
    "bytes": 65014
   },
   {
+   "ruta": "img/tex_nieve.webp",
+   "bytes": 17304
+  },
+  {
+   "ruta": "img/tex_nubes.webp",
+   "bytes": 33132
+  },
+  {
    "ruta": "img/tex_pasto.webp",
    "bytes": 229212
+  },
+  {
+   "ruta": "img/tex_sal.webp",
+   "bytes": 90016
   },
   {
    "ruta": "img/tex_tablas.webp",
